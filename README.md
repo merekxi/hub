@@ -1,0 +1,3 @@
+# Hub
+
+Media module registry.

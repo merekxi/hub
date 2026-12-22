@@ -1,0 +1,9 @@
+{
+  "name": "Media Registry",
+  "description": "Media sources registry",
+  "iconUrl": "https://raw.githubusercontent.com/merekxi/hub/refs/heads/main/icon.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/merekxi/hub/builds/plugins.json"
+  ]
+}
