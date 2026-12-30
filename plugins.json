@@ -646,27 +646,6 @@
         "fileHash": "sha256-96d38a8600841574b27ea9d2330a43db3ecc64f54b28743a7346d2892c264d93"
     },
     {
-        "url": "https://raw.githubusercontent.com/merekxi/hub/builds/Rate.cs3",
-        "status": 0,
-        "version": 2,
-        "name": ".Extension Rating تقييم الاضافات",
-        "internalName": "Rate",
-        "authors": [
-            "hub"
-        ],
-        "description": "",
-        "fileSize": 37121,
-        "repositoryUrl": "https://github.com/merekxi/hub",
-        "language": "ar",
-        "tvTypes": [
-            "TvSeries",
-            "Movie"
-        ],
-        "iconUrl": "https://raw.githubusercontent.com/merekxi/hub/refs/heads/main/Rate/src/main/icon.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-f6a5142e72c662cdc1b113081106c346bf3242126631f85975c018d23e25c44c"
-    },
-    {
         "url": "https://raw.githubusercontent.com/merekxi/hub/builds/Replaymatch.cs3",
         "status": 1,
         "version": 4,
